@@ -1,0 +1,825 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0189BB50BB6FC41079759542 /* LifeWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F79499FBB021C61ADC926BF8 /* LifeWidgetView.swift */; };
+		0ADD010E105DF59C33278430 /* WeekStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC76B7FC11003F490CF9760 /* WeekStrip.swift */; };
+		0C75FD537104C9C259D2B9FA /* BirthdaySettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5F33C161F2DD7443F39B96D /* BirthdaySettings.swift */; };
+		0F2C24C4F8552EDF490ADE6E /* CalendarPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD621937C1241BBE5F05A83B /* CalendarPalette.swift */; };
+		0F7E6B6E616B3070C9FB2BEC /* LifeCalendarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15C9B4AC568DAF19BF848B55 /* LifeCalendarApp.swift */; };
+		1235A76F0F41C5E3F679D8BF /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7A52D4BD9469F82324DD0473 /* InfoPlist.strings */; };
+		127F497FB6A5EAFF92C27AB0 /* CalendarPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD621937C1241BBE5F05A83B /* CalendarPalette.swift */; };
+		1CCADDD3C4B666AF028CCA35 /* WeekStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC76B7FC11003F490CF9760 /* WeekStrip.swift */; };
+		29929E864B1F1A8246C67DC1 /* CalendarModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4928E3AE895E43A347881AD /* CalendarModel.swift */; };
+		2DE2274578CD91ECC08EE59C /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7A52D4BD9469F82324DD0473 /* InfoPlist.strings */; };
+		2E3294AE45D36A6D5106A8A0 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7A52D4BD9469F82324DD0473 /* InfoPlist.strings */; };
+		31AD1D5D86C04AB65654C5E1 /* CalendarPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD621937C1241BBE5F05A83B /* CalendarPalette.swift */; };
+		3B8EB3139BD3009DB5C9DE0E /* LifeEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = F680D97BF52DA2BBB8697309 /* LifeEntry.swift */; };
+		3E9B06313C311C26CD32D508 /* BirthdayStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8FE8F7D1818AFF8ADD4927E /* BirthdayStore.swift */; };
+		4335595F3F43042628CC9A47 /* CalendarPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD621937C1241BBE5F05A83B /* CalendarPalette.swift */; };
+		435CDEA8DBFCCBC4D2E2D6B0 /* LifeWeeks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 993FDCC9CA8C5A61F4ED6A3F /* LifeWeeks.swift */; };
+		44B693ACAC757055884CFB7E /* LifeWeeks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 993FDCC9CA8C5A61F4ED6A3F /* LifeWeeks.swift */; };
+		4D9892F7B414BF7FF87934E7 /* LifeCalendarWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA43C55E03B320198E5FD922 /* LifeCalendarWidget.swift */; };
+		50603296743929295EDF71CF /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A24830E81D4801EF0B087021 /* Localizable.strings */; };
+		56EAB3CD6EF48BB6862CC63C /* LifeWeeks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 993FDCC9CA8C5A61F4ED6A3F /* LifeWeeks.swift */; };
+		5921CD94101E05BEC48A23CD /* BirthdaySettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5F33C161F2DD7443F39B96D /* BirthdaySettings.swift */; };
+		624961E8BE4CEDFFE5665B7F /* LifeProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 347162AB6E2FA364B8F0BA2A /* LifeProvider.swift */; };
+		63177A564426820EA421A364 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4835745B062A94C5A57D44D4 /* Assets.xcassets */; };
+		71CC9D4E6C238A6563342338 /* LifeWeeks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 993FDCC9CA8C5A61F4ED6A3F /* LifeWeeks.swift */; };
+		7408980BAA07997FF71EA0D1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6F08DF88ED2ED6782A16F8AC /* Assets.xcassets */; };
+		7A094CA7DF49B3A0C4A8B382 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA1D9192161C6CA68C30C15E /* CalendarView.swift */; };
+		7A8AB8975827AADE33765C72 /* WeekStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC76B7FC11003F490CF9760 /* WeekStrip.swift */; };
+		7CBC9BDC2C31008135519C0E /* CalendarModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4928E3AE895E43A347881AD /* CalendarModel.swift */; };
+		7FAF8FDBFFAA8D90D21A6376 /* BirthdayStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8FE8F7D1818AFF8ADD4927E /* BirthdayStore.swift */; };
+		824EC48BEC5022FEC9522B49 /* WeekStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC76B7FC11003F490CF9760 /* WeekStrip.swift */; };
+		915F88EB3BB26A91511639CF /* LifeWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F79499FBB021C61ADC926BF8 /* LifeWidgetView.swift */; };
+		96070B1C35777C2D83C2EC43 /* BirthdayStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8FE8F7D1818AFF8ADD4927E /* BirthdayStore.swift */; };
+		AD88E2B59F55A2845F519380 /* BirthdayStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8FE8F7D1818AFF8ADD4927E /* BirthdayStore.swift */; };
+		BB36AB70848BB16CA52D6019 /* LifeCalendarWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 16C1728EE0C4219325ACD9C3 /* LifeCalendarWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BF245A4E3E90F4010395E663 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A24830E81D4801EF0B087021 /* Localizable.strings */; };
+		C61996B3825274B7F7F2A107 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA1D9192161C6CA68C30C15E /* CalendarView.swift */; };
+		CB57CA61F82CF3374B9715FE /* LifeProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 347162AB6E2FA364B8F0BA2A /* LifeProvider.swift */; };
+		D143A8B412DE5349A1B9BCB2 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7A52D4BD9469F82324DD0473 /* InfoPlist.strings */; };
+		D37FCAA2B4DE492BB8BF787C /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A24830E81D4801EF0B087021 /* Localizable.strings */; };
+		DEAAECCE0A9345F102F6071D /* LifeEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = F680D97BF52DA2BBB8697309 /* LifeEntry.swift */; };
+		E360FEA844651D121FE84625 /* LifeCalendarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15C9B4AC568DAF19BF848B55 /* LifeCalendarApp.swift */; };
+		E8B89CED0E526A22C5D1C29F /* LifeCalendarMacWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A856384B24B6258E43BDD1CC /* LifeCalendarMacWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E976E7083DC3E3CF510DC561 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A24830E81D4801EF0B087021 /* Localizable.strings */; };
+		EBE87FC314965A358DE96985 /* LifeCalendarWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA43C55E03B320198E5FD922 /* LifeCalendarWidget.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		92BBD005B7AD078BD862056A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 25CA323812F6615262F4F03E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2CA46BFE0BB271774650E6FF;
+			remoteInfo = LifeCalendarMacWidget;
+		};
+		DE9229EA790CDF3126CDD793 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 25CA323812F6615262F4F03E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 95232B6068C3D35F035A5D19;
+			remoteInfo = LifeCalendarWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		00AD2DCCED46C90727AA2D7C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BB36AB70848BB16CA52D6019 /* LifeCalendarWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9845B7CFDA20C7F42CCB234A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E8B89CED0E526A22C5D1C29F /* LifeCalendarMacWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00B74150E38F64D844D73569 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		048C6A1793FBB2C94547351B /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		04A4E4D35F38333B5140B94F /* LifeCalendarWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LifeCalendarWidget.entitlements; sourceTree = "<group>"; };
+		15C9B4AC568DAF19BF848B55 /* LifeCalendarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeCalendarApp.swift; sourceTree = "<group>"; };
+		16C1728EE0C4219325ACD9C3 /* LifeCalendarWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = LifeCalendarWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		16ED41528DA81EE832589073 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		205492C9F4678994E1DB8736 /* LifeCalendarMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LifeCalendarMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B52405247AE4C2449DBD75C /* LifeCalendar.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LifeCalendar.entitlements; sourceTree = "<group>"; };
+		2BE9285FDB3D72794A1222E0 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		347162AB6E2FA364B8F0BA2A /* LifeProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeProvider.swift; sourceTree = "<group>"; };
+		37AC5CFE7BDFFFF7A804151A /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		3BEE4C7DFC3EE46203DA9187 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		3D1DD0B6F9E092C03C85B684 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
+		3ED1C5765F89E078D866BCC2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4835745B062A94C5A57D44D4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5E69790C313E8F8E61A3E6BF /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		6F08DF88ED2ED6782A16F8AC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8EC76B7FC11003F490CF9760 /* WeekStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekStrip.swift; sourceTree = "<group>"; };
+		993FDCC9CA8C5A61F4ED6A3F /* LifeWeeks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeWeeks.swift; sourceTree = "<group>"; };
+		9D021ED998FD35BAA1BEADB6 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		A0B4E1A3DD8139DD2484402A /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		A296C4497CD6F49AE3B2A170 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		A4928E3AE895E43A347881AD /* CalendarModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarModel.swift; sourceTree = "<group>"; };
+		A856384B24B6258E43BDD1CC /* LifeCalendarMacWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LifeCalendarMacWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A8720FA470A78FC1C40688BF /* LifeCalendar.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LifeCalendar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E1A49490DC79092ECDFE331E /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		E5F33C161F2DD7443F39B96D /* BirthdaySettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirthdaySettings.swift; sourceTree = "<group>"; };
+		E8FE8F7D1818AFF8ADD4927E /* BirthdayStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirthdayStore.swift; sourceTree = "<group>"; };
+		EA1D9192161C6CA68C30C15E /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		F1FE3CEA27EE060834E07ED3 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		F5235112029C3A7FDC72DA58 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Localizable.strings; sourceTree = "<group>"; };
+		F680D97BF52DA2BBB8697309 /* LifeEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeEntry.swift; sourceTree = "<group>"; };
+		F79499FBB021C61ADC926BF8 /* LifeWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeWidgetView.swift; sourceTree = "<group>"; };
+		FA43C55E03B320198E5FD922 /* LifeCalendarWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeCalendarWidget.swift; sourceTree = "<group>"; };
+		FD621937C1241BBE5F05A83B /* CalendarPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarPalette.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		04ABFC26885682B7CBAD6F5B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4835745B062A94C5A57D44D4 /* Assets.xcassets */,
+				E5F33C161F2DD7443F39B96D /* BirthdaySettings.swift */,
+				A4928E3AE895E43A347881AD /* CalendarModel.swift */,
+				EA1D9192161C6CA68C30C15E /* CalendarView.swift */,
+				2B52405247AE4C2449DBD75C /* LifeCalendar.entitlements */,
+				15C9B4AC568DAF19BF848B55 /* LifeCalendarApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		5D4E31A304BC02A1C791F9E1 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				3ED1C5765F89E078D866BCC2 /* Info.plist */,
+				04A4E4D35F38333B5140B94F /* LifeCalendarWidget.entitlements */,
+				FA43C55E03B320198E5FD922 /* LifeCalendarWidget.swift */,
+				F680D97BF52DA2BBB8697309 /* LifeEntry.swift */,
+				347162AB6E2FA364B8F0BA2A /* LifeProvider.swift */,
+				F79499FBB021C61ADC926BF8 /* LifeWidgetView.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		671F605007C3DF1903BA31F8 = {
+			isa = PBXGroup;
+			children = (
+				04ABFC26885682B7CBAD6F5B /* App */,
+				D89C8E532C67F89DEE89F27F /* Mac */,
+				F90D8C303B035D60D1C0E6A4 /* Shared */,
+				5D4E31A304BC02A1C791F9E1 /* Widget */,
+				8EF5055ADB68AC1E4C4F5A57 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8EF5055ADB68AC1E4C4F5A57 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A8720FA470A78FC1C40688BF /* LifeCalendar.app */,
+				205492C9F4678994E1DB8736 /* LifeCalendarMac.app */,
+				A856384B24B6258E43BDD1CC /* LifeCalendarMacWidget.appex */,
+				16C1728EE0C4219325ACD9C3 /* LifeCalendarWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C31A7AC8B4D90EB2675D9143 /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				7A52D4BD9469F82324DD0473 /* InfoPlist.strings */,
+				A24830E81D4801EF0B087021 /* Localizable.strings */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		D89C8E532C67F89DEE89F27F /* Mac */ = {
+			isa = PBXGroup;
+			children = (
+				6F08DF88ED2ED6782A16F8AC /* Assets.xcassets */,
+			);
+			path = Mac;
+			sourceTree = "<group>";
+		};
+		F90D8C303B035D60D1C0E6A4 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				E8FE8F7D1818AFF8ADD4927E /* BirthdayStore.swift */,
+				FD621937C1241BBE5F05A83B /* CalendarPalette.swift */,
+				993FDCC9CA8C5A61F4ED6A3F /* LifeWeeks.swift */,
+				8EC76B7FC11003F490CF9760 /* WeekStrip.swift */,
+				C31A7AC8B4D90EB2675D9143 /* Localization */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2CA46BFE0BB271774650E6FF /* LifeCalendarMacWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7DB13E528B49E41DD9F31FB8 /* Build configuration list for PBXNativeTarget "LifeCalendarMacWidget" */;
+			buildPhases = (
+				C4EC7B074E9EE06ED8EB4495 /* Sources */,
+				FEC1B1014F396592BB861C96 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LifeCalendarMacWidget;
+			productName = LifeCalendarMacWidget;
+			productReference = A856384B24B6258E43BDD1CC /* LifeCalendarMacWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		5C15987DDD884786E6CEE6CE /* LifeCalendar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B4FF314FD2E90539DEE3D63A /* Build configuration list for PBXNativeTarget "LifeCalendar" */;
+			buildPhases = (
+				5EFABAD8CC981FC0062E5749 /* Sources */,
+				0CABA69232158B56507DB1F1 /* Resources */,
+				00AD2DCCED46C90727AA2D7C /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A6F7D297C1E6C0185DD32D5A /* PBXTargetDependency */,
+			);
+			name = LifeCalendar;
+			productName = LifeCalendar;
+			productReference = A8720FA470A78FC1C40688BF /* LifeCalendar.app */;
+			productType = "com.apple.product-type.application";
+		};
+		95232B6068C3D35F035A5D19 /* LifeCalendarWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0B77A7823507E673E53BDCD4 /* Build configuration list for PBXNativeTarget "LifeCalendarWidget" */;
+			buildPhases = (
+				F0AC734337BD768917C69377 /* Sources */,
+				49E551A55A0CC7D18FBCF566 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LifeCalendarWidget;
+			productName = LifeCalendarWidget;
+			productReference = 16C1728EE0C4219325ACD9C3 /* LifeCalendarWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F2D95624409EF9777E1401DC /* LifeCalendarMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A34F9626B6C468D7D336CDD /* Build configuration list for PBXNativeTarget "LifeCalendarMac" */;
+			buildPhases = (
+				7515659D1894C22E8E68B917 /* Sources */,
+				AD61374D3231ED5A1165F559 /* Resources */,
+				9845B7CFDA20C7F42CCB234A /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0062D05D6B697EFB7FC084BD /* PBXTargetDependency */,
+			);
+			name = LifeCalendarMac;
+			productName = LifeCalendarMac;
+			productReference = 205492C9F4678994E1DB8736 /* LifeCalendarMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		25CA323812F6615262F4F03E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2CA46BFE0BB271774650E6FF = {
+						DevelopmentTeam = D94U4974PJ;
+						ProvisioningStyle = Automatic;
+					};
+					5C15987DDD884786E6CEE6CE = {
+						DevelopmentTeam = D94U4974PJ;
+						ProvisioningStyle = Automatic;
+					};
+					95232B6068C3D35F035A5D19 = {
+						DevelopmentTeam = D94U4974PJ;
+						ProvisioningStyle = Automatic;
+					};
+					F2D95624409EF9777E1401DC = {
+						DevelopmentTeam = D94U4974PJ;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 0C12B27DBFCC81DCF2ED2F8D /* Build configuration list for PBXProject "LifeCalendar" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				de,
+				en,
+				es,
+				fr,
+				ja,
+				"zh-Hans",
+				"zh-Hant",
+			);
+			mainGroup = 671F605007C3DF1903BA31F8;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5C15987DDD884786E6CEE6CE /* LifeCalendar */,
+				F2D95624409EF9777E1401DC /* LifeCalendarMac */,
+				2CA46BFE0BB271774650E6FF /* LifeCalendarMacWidget */,
+				95232B6068C3D35F035A5D19 /* LifeCalendarWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0CABA69232158B56507DB1F1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				63177A564426820EA421A364 /* Assets.xcassets in Resources */,
+				2DE2274578CD91ECC08EE59C /* InfoPlist.strings in Resources */,
+				50603296743929295EDF71CF /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		49E551A55A0CC7D18FBCF566 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D143A8B412DE5349A1B9BCB2 /* InfoPlist.strings in Resources */,
+				D37FCAA2B4DE492BB8BF787C /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD61374D3231ED5A1165F559 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7408980BAA07997FF71EA0D1 /* Assets.xcassets in Resources */,
+				1235A76F0F41C5E3F679D8BF /* InfoPlist.strings in Resources */,
+				E976E7083DC3E3CF510DC561 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FEC1B1014F396592BB861C96 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E3294AE45D36A6D5106A8A0 /* InfoPlist.strings in Resources */,
+				BF245A4E3E90F4010395E663 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5EFABAD8CC981FC0062E5749 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C75FD537104C9C259D2B9FA /* BirthdaySettings.swift in Sources */,
+				3E9B06313C311C26CD32D508 /* BirthdayStore.swift in Sources */,
+				7CBC9BDC2C31008135519C0E /* CalendarModel.swift in Sources */,
+				127F497FB6A5EAFF92C27AB0 /* CalendarPalette.swift in Sources */,
+				C61996B3825274B7F7F2A107 /* CalendarView.swift in Sources */,
+				E360FEA844651D121FE84625 /* LifeCalendarApp.swift in Sources */,
+				71CC9D4E6C238A6563342338 /* LifeWeeks.swift in Sources */,
+				7A8AB8975827AADE33765C72 /* WeekStrip.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7515659D1894C22E8E68B917 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5921CD94101E05BEC48A23CD /* BirthdaySettings.swift in Sources */,
+				96070B1C35777C2D83C2EC43 /* BirthdayStore.swift in Sources */,
+				29929E864B1F1A8246C67DC1 /* CalendarModel.swift in Sources */,
+				0F2C24C4F8552EDF490ADE6E /* CalendarPalette.swift in Sources */,
+				7A094CA7DF49B3A0C4A8B382 /* CalendarView.swift in Sources */,
+				0F7E6B6E616B3070C9FB2BEC /* LifeCalendarApp.swift in Sources */,
+				44B693ACAC757055884CFB7E /* LifeWeeks.swift in Sources */,
+				824EC48BEC5022FEC9522B49 /* WeekStrip.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4EC7B074E9EE06ED8EB4495 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD88E2B59F55A2845F519380 /* BirthdayStore.swift in Sources */,
+				4335595F3F43042628CC9A47 /* CalendarPalette.swift in Sources */,
+				EBE87FC314965A358DE96985 /* LifeCalendarWidget.swift in Sources */,
+				3B8EB3139BD3009DB5C9DE0E /* LifeEntry.swift in Sources */,
+				CB57CA61F82CF3374B9715FE /* LifeProvider.swift in Sources */,
+				56EAB3CD6EF48BB6862CC63C /* LifeWeeks.swift in Sources */,
+				0189BB50BB6FC41079759542 /* LifeWidgetView.swift in Sources */,
+				1CCADDD3C4B666AF028CCA35 /* WeekStrip.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0AC734337BD768917C69377 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7FAF8FDBFFAA8D90D21A6376 /* BirthdayStore.swift in Sources */,
+				31AD1D5D86C04AB65654C5E1 /* CalendarPalette.swift in Sources */,
+				4D9892F7B414BF7FF87934E7 /* LifeCalendarWidget.swift in Sources */,
+				DEAAECCE0A9345F102F6071D /* LifeEntry.swift in Sources */,
+				624961E8BE4CEDFFE5665B7F /* LifeProvider.swift in Sources */,
+				435CDEA8DBFCCBC4D2E2D6B0 /* LifeWeeks.swift in Sources */,
+				915F88EB3BB26A91511639CF /* LifeWidgetView.swift in Sources */,
+				0ADD010E105DF59C33278430 /* WeekStrip.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0062D05D6B697EFB7FC084BD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2CA46BFE0BB271774650E6FF /* LifeCalendarMacWidget */;
+			targetProxy = 92BBD005B7AD078BD862056A /* PBXContainerItemProxy */;
+		};
+		A6F7D297C1E6C0185DD32D5A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 95232B6068C3D35F035A5D19 /* LifeCalendarWidget */;
+			targetProxy = DE9229EA790CDF3126CDD793 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		7A52D4BD9469F82324DD0473 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				5E69790C313E8F8E61A3E6BF /* de */,
+				37AC5CFE7BDFFFF7A804151A /* en */,
+				16ED41528DA81EE832589073 /* es */,
+				9D021ED998FD35BAA1BEADB6 /* fr */,
+				A296C4497CD6F49AE3B2A170 /* ja */,
+				F1FE3CEA27EE060834E07ED3 /* zh-Hans */,
+				A0B4E1A3DD8139DD2484402A /* zh-Hant */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		A24830E81D4801EF0B087021 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F5235112029C3A7FDC72DA58 /* de */,
+				048C6A1793FBB2C94547351B /* en */,
+				3D1DD0B6F9E092C03C85B684 /* es */,
+				3BEE4C7DFC3EE46203DA9187 /* fr */,
+				00B74150E38F64D844D73569 /* ja */,
+				2BE9285FDB3D72794A1222E0 /* zh-Hans */,
+				E1A49490DC79092ECDFE331E /* zh-Hant */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		00069982A474B09F11F5088F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widget/LifeCalendarWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Life Calendar";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifecalendar.weekgrid.f4f48125.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		20E1A0697D49857F6EA2E1E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Mac/LifeCalendarMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mac/AppInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Life Calendar";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifecalendar.weekgrid.f4f48125.mac;
+				PRODUCT_NAME = LifeCalendar;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		3D3A155B84646B361C0098DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Mac/LifeCalendarMacWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mac/WidgetInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Life Calendar";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifecalendar.weekgrid.f4f48125.mac.widget;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		5DBAEC62D55FE767FC2C5FE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = D94U4974PJ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9ADF91F096CFDD1E7549C93A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/LifeCalendar.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Life Calendar";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifecalendar.weekgrid.f4f48125;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B31A66274EF8A82A69D194B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/LifeCalendar.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Life Calendar";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifecalendar.weekgrid.f4f48125;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D6DE11142D88E9033AC3C265 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widget/LifeCalendarWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Life Calendar";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifecalendar.weekgrid.f4f48125.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DD3589E1077B8BC1A4429A5B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Mac/LifeCalendarMacWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mac/WidgetInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Life Calendar";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifecalendar.weekgrid.f4f48125.mac.widget;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		E31CE4CFB6F736EA73E77A7B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Mac/LifeCalendarMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mac/AppInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Life Calendar";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifecalendar.weekgrid.f4f48125.mac;
+				PRODUCT_NAME = LifeCalendar;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		EA3D6A476C87756B861611D8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = D94U4974PJ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0B77A7823507E673E53BDCD4 /* Build configuration list for PBXNativeTarget "LifeCalendarWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00069982A474B09F11F5088F /* Debug */,
+				D6DE11142D88E9033AC3C265 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		0C12B27DBFCC81DCF2ED2F8D /* Build configuration list for PBXProject "LifeCalendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5DBAEC62D55FE767FC2C5FE9 /* Debug */,
+				EA3D6A476C87756B861611D8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1A34F9626B6C468D7D336CDD /* Build configuration list for PBXNativeTarget "LifeCalendarMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20E1A0697D49857F6EA2E1E1 /* Debug */,
+				E31CE4CFB6F736EA73E77A7B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7DB13E528B49E41DD9F31FB8 /* Build configuration list for PBXNativeTarget "LifeCalendarMacWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D3A155B84646B361C0098DC /* Debug */,
+				DD3589E1077B8BC1A4429A5B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B4FF314FD2E90539DEE3D63A /* Build configuration list for PBXNativeTarget "LifeCalendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9ADF91F096CFDD1E7549C93A /* Debug */,
+				B31A66274EF8A82A69D194B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 25CA323812F6615262F4F03E /* Project object */;
+}
